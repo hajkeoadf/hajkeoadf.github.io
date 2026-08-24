@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "hajkeoadf"
-description              : "hajkeoadf's homepage"
+description              : ""
 repository               : "hajkeoadf/hajkeoadf.github.io"
 google_scholar_stats_use_cdn : true
 
@@ -23,7 +23,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yuxin He"
   avatar           : "images/avatar.jpg"
-  bio              : "Master student in the School of Intelligent Systems Engineering, Sun Yat-sen University"
+  bio              : "Master student in Sun Yat-sen University"
   location         : "Shenzhen, China"
   employer         :
   pubmed           : 
