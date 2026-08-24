@@ -35,7 +35,7 @@ I welcome academic collaboration and internship opportunities. Please contact me
 </div>
 </div>
 
-- [Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet](https://github.com), A, B, C, **CVPR 2020**
+- [StoryTheater: Benchmark and Baseline for Interactive Story Generation](https://openaccess.thecvf.com/content/CVPR2026W/AISTORY/papers/Cheng_StoryTheater_Benchmark_and_Baseline_for_Interactive_Story_Generation_CVPRW_2026_paper.pdf), Junhao Cheng, Baiqiao Yin, Kaixin Cai, Minbin Huang, Hanhui Li, **Yuxin He**, Xi Lu. Yue Li, Yifei Li, Yuhao Cheng, Yiqiang Yan, Xiaodan Liang, **CVPR Workshop 2026**
 
 # 📖 Educations
 - *2025.06 - now*, Master, Sun Yat-sen University, Shenzhen. 
@@ -45,5 +45,4 @@ I welcome academic collaboration and internship opportunities. Please contact me
 - *2024.09 - 2025.01*, [Robosense](https://www.robosense.ai/en), Shenzhen.
 
 # 🎖 Honors and Awards
-- *2021.10* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet. 
-- *2021.09* Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus ornare aliquet ipsum, ac tempus justo dapibus sit amet.
+- *2023* Second prize in the Robocup.
