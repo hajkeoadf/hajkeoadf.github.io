@@ -17,11 +17,11 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-I am currently a master's student at the School of Intelligent Systems Engineering, Sun Yat-sen University, supervised by Prof. Jianqing Peng. I received my B.Eng. degree from the same school.
+I am currently a master's student at the School of Intelligent Systems Engineering, Sun Yat-sen University, supervised by Prof. [Jianqing Peng 彭键清](https://scholar.google.com/citations?user=MfBf-PoAAAAJ&hl=en&oi=ao). I received my B.Eng. degree from the same school.
 
 My research focuses on continuum robotics and their control methods.
 
-I welcome academic collaboration and internship opportunities. Please contact me via QQ email: [heyuxin8222@qq.com](mailto:heyuxin8222@qq.com).
+I welcome academic collaboration and internship opportunities. Please contact me via [email](mailto:heyuxin8222@qq.com).
 
 # 📝 Publications 
 
