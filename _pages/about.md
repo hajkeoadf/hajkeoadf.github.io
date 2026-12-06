@@ -28,7 +28,7 @@ I welcome academic collaboration and internship opportunities. Please contact me
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">IROS 2026</div><img src='images/framework-iros.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-**A Structured Framework for Physics-Guided Residual Kinematic Modeling and Hybrid IK–RL Control of Tendon-Driven Continuum Robots**
+**[A Structured Framework for Physics-Guided Residual Kinematic Modeling and Hybrid IK–RL Control of Tendon-Driven Continuum Robots](https://ieeexplore.ieee.org/abstract/document/11776699)**
 
 **Yuxin He**, Wanlin Mai, Zijie Yang, [Wanquan Liu](https://scholar.google.com/citations?hl=zh-CN&user=3FmqYtgAAAAJ&view_op=list_works&sortby=pubdate), [Jianqing Peng](https://scholar.google.com/citations?user=MfBf-PoAAAAJ&hl=en&oi=ao)
 
@@ -39,7 +39,7 @@ I welcome academic collaboration and internship opportunities. Please contact me
 
 # 📖 Educations
 - *2025.06 - now*, Master, Sun Yat-sen University, Shenzhen. 
-- *2021.09 - 2025.06*, Undergraduate, Sun Yat-sen University, Shenzhen. 
+- *2021.09 - 2025.06*, Bachelor, Sun Yat-sen University, Shenzhen. 
 
 # 💻 Internships
 - *2024.09 - 2025.01*, [Robosense](https://www.robosense.ai/en), Shenzhen.
